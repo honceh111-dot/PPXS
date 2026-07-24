@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PPXS 创意玩具与生活好物，让日常多一点好玩。">
+  <title>PPXS｜让日常更好玩</title>
+  <link rel="icon" href="assets/images/ppxs-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement" data-i18n="announcement">欢迎来到 PPXS · 创意玩具与生活好物</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="PPXS 首页">
+      <img src="assets/images/ppxs-logo.png" alt="PPXS">
+    </a>
+    <button class="menu-toggle" aria-label="打开菜单" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#new" data-i18n="navNew">新品发现</a>
+      <a href="#collections" data-i18n="navCollections">玩趣系列</a>
+      <a href="#story" data-i18n="navStory">关于 PPXS</a>
+    </nav>
+    <button class="language-toggle" type="button" aria-label="切换语言">EN</button>
+  </header>
+
+  <main>
+    <section class="hero" id="new">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="heroEyebrow">PLAYFUL THINGS · 2026</p>
+        <h1 data-i18n="heroTitle">把一点好玩<br>带进每一天。</h1>
+        <p class="hero-text" data-i18n="heroText">从会发光的小玩意，到让出行更轻松的创意装备。PPXS 为日常添加恰到好处的惊喜。</p>
+        <a class="button button-dark" href="#collections" data-i18n="heroCta">探索全部好物 <span>↘</span></a>
+      </div>
+      <a class="hero-product reveal" href="product.html?id=animal-hat-projector" aria-label="查看萌宠帽子投影灯">
+        <div class="sticker"><b>NEW</b><span data-i18n="heroSticker">四款萌趣角色</span></div>
+        <img src="assets/images/animal-hat-projector.png" alt="PPXS 萌宠帽子投影灯系列">
+        <div class="hero-product-label"><span data-i18n="heroProduct">萌宠帽子投影灯</span><strong>¥129</strong></div>
+      </a>
+    </section>
+
+    <section class="marquee" aria-label="品牌标语"><div>PLAY MORE · LIVE BRIGHT · STAY CURIOUS · PLAY MORE · LIVE BRIGHT · STAY CURIOUS ·</div></section>
+
+    <section class="collection section" id="collections">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow" data-i18n="collectionEyebrow">CURATED FOR FUN</p><h2 data-i18n="collectionTitle">今天，想玩点什么？</h2></div>
+        <p data-i18n="collectionText">精挑四件好物，给居家、出行和灵感时刻。</p>
+      </div>
+      <div class="filter-row reveal" role="group" aria-label="产品筛选">
+        <button class="filter active" data-filter="all" data-i18n="filterAll">全部</button>
+        <button class="filter" data-filter="play" data-i18n="filterPlay">玩趣</button>
+        <button class="filter" data-filter="home" data-i18n="filterHome">居家</button>
+        <button class="filter" data-filter="outdoor" data-i18n="filterOutdoor">出行</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="brand-story section" id="story">
+      <div class="story-visual reveal">
+        <div class="logo-card"><img src="assets/images/ppxs-logo.png" alt="PPXS logo"><p>PLAY · PICKS · SURPRISE</p></div>
+        <span class="spark spark-a">✦</span><span class="spark spark-b">✦</span>
+      </div>
+      <div class="story-copy reveal">
+        <p class="eyebrow" data-i18n="storyEyebrow">OUR LITTLE IDEA</p>
+        <h2 data-i18n="storyTitle">好奇心，<br>从来不分年龄。</h2>
+        <p data-i18n="storyText">PPXS 相信，好设计不必严肃。我们寻找那些有趣、好用，又能让人会心一笑的东西，让每个普通日常都多一种玩法。</p>
+        <div class="values"><span data-i18n="valueOne">01 好玩</span><span data-i18n="valueTwo">02 好用</span><span data-i18n="valueThree">03 好奇</span></div>
+      </div>
+    </section>
+
+    <section class="newsletter section reveal">
+      <div><p class="eyebrow" data-i18n="newsletterEyebrow">JOIN THE PLAY CLUB</p><h2 data-i18n="newsletterTitle">新鲜好玩，第一时间告诉你。</h2></div>
+      <form id="newsletterForm"><label class="sr-only" for="email">Email</label><input id="email" type="email" placeholder="你的邮箱 / Email" required><button type="submit" data-i18n="subscribe">订阅 ↗</button></form>
+      <p class="form-message" id="formMessage" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="index.html"><img src="assets/images/ppxs-logo.png" alt="PPXS"></a>
+    <p data-i18n="footerLine">把世界装进好奇心里。</p>
+    <div class="footer-bottom"><span>© 2026 PPXS</span><span data-i18n="footerRights">创意生活实验室 · All rights reserved.</span></div>
+  </footer>
+  <script src="product-data.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
